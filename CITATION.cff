@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Written permission is required before reuse; approved use must cite this software."
+title: "X-ray Parameter Trend Explorer"
+type: software
+authors:
+  - family-names: "Varun"
+    given-names: "M."
+    affiliation: "CHRIST (Deemed to be University), Bengaluru, India"
+repository-code: "https://github.com/varunastronomy/xray-parameter-trend-explorer"
+abstract: "Interactive all-pairs plotting and exploratory trend grouping for tabulated X-ray analysis parameters."
+version: 1.0.0
+date-released: 2026-09-27
