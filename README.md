@@ -1,6 +1,12 @@
-<p align="center"><img src="assets/banner.svg" alt="X-ray Parameter Trend Explorer cover" width="100%"></p>
+<!-- PORTFOLIO_VISUAL_START -->
+<p align="center">
+  <img src="assets/portfolio-header.gif" width="960" alt="X-ray Parameter Trend Explorer · Inspect pairwise trends in timing and spectral parameters.">
+</p>
+<!-- PORTFOLIO_VISUAL_END -->
 
 # X-ray Parameter Trend Explorer
+
+[X-ray Parameter Trend Explorer cover](assets/banner.svg)
 
 [![Quality checks](https://github.com/varunastronomy/xray-parameter-trend-explorer/actions/workflows/quality-checks.yml/badge.svg)](https://github.com/varunastronomy/xray-parameter-trend-explorer/actions/workflows/quality-checks.yml)
 
